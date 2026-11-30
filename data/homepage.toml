@@ -21,8 +21,8 @@
 
 #image = "/images/club_banner_spring.webp"
 #image = "/images/club_banner_summer.webp"
-image = "/images/club_banner_fall.webp"
-#image = "/images/club_banner_winter.webp"
+#image = "/images/club_banner_fall.webp"
+image = "/images/club_banner_winter.webp"
 alt = "Brunswick Shores ARC Banner"
 
 
@@ -36,10 +36,14 @@ text = "Welcome to the digital home of the Brunswick Shores Amateur Radio Club (
 
 # Seasonal alert / callout
 enable_seasonal = true
-seasonal_title = "🍂 Fall On The Air"
-seasonal_text = "With cooler weather rolling in, it's peak operating season across coastal Carolina! Join us for our weekly local nets, upcoming club gatherings, and outdoor operating events. Check out our schedule below or stop by our next meeting to say hello."
+# Fall Callout
+#seasonal_title = "🍂 Fall On The Air"
+#seasonal_text = "With cooler weather rolling in, it's peak operating season across coastal Carolina! Join us for our weekly local nets, upcoming club gatherings, and outdoor operating events. Check out our schedule below or stop by our next meeting to say hello."
+# Winter Callout
+seasonal_title = "🎄 Winter Season & Holiday Fellowship"
+seasonal_text = "As we wrap up another great year on the air, join fellow members for our December Holiday Party at Los Nuevos Charros in Sunset Beach, our weekly Saturday breakfast gatherings, and upcoming Winter Field Day planning."
 
-last_updated = "October 25, 2026"
+last_updated = "November 30, 2026"
 
 # ====================================================================
 # 🎙️ ROUTINE CLUB NET SCHEDULES
