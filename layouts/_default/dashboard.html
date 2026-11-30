@@ -198,14 +198,19 @@
             <img src="/images/club_logo.webp" alt="BSARC Logo" style="display: block; margin: 0 auto; max-width: 180px; height: auto;">
         </div>
         
+        <!-- Payment Confirmation Banner (Hidden unless returning with ?payment=success) -->
+        <div id="paypal-thank-you" style="display: none; background-color: #e8f5e9; color: #1b5e20; border: 1px solid #81c784; border-radius: 6px; padding: 12px 16px; margin-bottom: 20px; font-size: 14px;">
+            <strong>73! Thank you for your BSARC dues payment.</strong> Your transaction is complete.
+        </div>
+
         <div style="margin-bottom: 35px; background-color: #f4fbf4; padding: 18px; border-radius: 8px; border: 1px solid #c8e6c9; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-            <h3 style="font-size: 15px; font-weight: bold; margin: 0 0 10px 0; border-bottom: 2px solid #2e7d32; padding-bottom: 6px; letter-spacing: 0.05em; text-transform: uppercase; color: #2e7d32;">Membership & Dues</h3>
+            <h3 style="font-size: 15px; font-weight: bold; margin: 0 0 10px 0; border-bottom: 2px solid #2e7d32; padding-bottom: 6px; letter-spacing: 0.05em; text-transform: uppercase; color: #2e7d32;">Membership &amp; Dues</h3>
             <p style="font-size: 13px; color: #444444; line-height: 1.5; margin-bottom: 15px;">
                 Member Dues are <strong>$30.00</strong> (or $40.00 for family). You can securely pay your annual dues using the PayPal portal below.
             </p>
-    
+
             <div style="text-align: center; margin-bottom: 15px;">
-                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" style="margin: 0; display: inline-block;">
+                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" style="margin: 0; display: inline-block;">
                     <input type="hidden" name="cmd" value="_s-xclick">
                     <input type="hidden" name="hosted_button_id" value="N5NHK57GNLMZQ">
                     <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!" style="max-width: 100%; transition: transform 0.2s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
@@ -222,6 +227,19 @@
                 Brunswick Shores Amateur Radio Club is an IRS-recognized 501(c)(3) tax-exempt organization. Determination letter and EIN available upon request. Annual membership dues support club operations, repeaters, and facilities, and are not tax-deductible as charitable contributions.
             </p>
         </div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get("payment") === "success") {
+            const banner = document.getElementById("paypal-thank-you");
+            if (banner) {
+                banner.style.display = "block";
+            }
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+    });
+</script>
         
         <div style="margin-bottom: 35px;">
             <h3 style="font-size: 14px; font-weight: bold; margin: 0 0 10px 0; border-bottom: 2px solid #111111; padding-bottom: 6px; letter-spacing: 0.05em; text-transform: uppercase; color: #111111;">QRZ Callsign Lookup</h3>
